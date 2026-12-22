@@ -1,19 +1,19 @@
 {
   "about": "The latest videos on YouTube for the site's FULL HISTORY VIDEOS menu, one for each weighting and colouring: usd-age and btc-age, each bar as its share of the day's realized cap and of all the coins, stacked in age bands (VIDEO (% USD-AGE), VIDEO (% BTC-AGE)), and usd-lthsth and btc-lthsth, split into short- and long-term holders (VIDEO (% USD-LTH/STH), VIDEO (% BTC-LTH/STH)). Written by .github/workflows/video.yml once an upload is viewable (unlisted or public); null until then.",
   "usd-age": {
-    "id": "FbwgBOLxjEA",
-    "end": "2026-11-21"
+    "id": "FoRm15AKZps",
+    "end": "2026-12-21"
   },
   "btc-age": {
-    "id": "TwrnaHtJzkY",
-    "end": "2026-11-21"
+    "id": "f9PBMRAO0QE",
+    "end": "2026-12-21"
   },
   "usd-lthsth": {
-    "id": "vMA6pq0Cx-s",
-    "end": "2026-11-21"
+    "id": "uoBdkRCp7mw",
+    "end": "2026-12-21"
   },
   "btc-lthsth": {
-    "id": "qaNS-zT0sEU",
-    "end": "2026-11-21"
+    "id": "Bfv0PqHjFEk",
+    "end": "2026-12-21"
   }
 }
